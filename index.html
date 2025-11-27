@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Notes Management</h1>
+        <button id="addBtn">+ Add Note</button>
+    </header>
+
+    <div class="container">
+        <div id="notesList" class="notes-grid"></div>
+    </div>
+
+    <!-- Popup Form -->
+    <div id="popup" class="popup hidden">
+        <div class="popup-content">
+            <h2 id="popupTitle">Add Note</h2>
+            <input type="text" id="noteTitle" placeholder="Title">
+            <textarea id="noteContent" placeholder="Content"></textarea>
+
+            <div class="actions">
+                <button id="saveBtn">Save</button>
+                <button id="cancelBtn" class="cancel">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
